@@ -107,24 +107,24 @@ window.PORTFOLIO = {
   projects: [
     { name: "Merchant Dashboard, AI Onboarding & API Development", company: "Webxpay", url: "", image: "",
       text: "Contributed to the development of multiple high-impact solutions at Webxpay, including an AI-powered onboarding system, merchant dashboards, and backend APIs for mobile applications. Demonstrated adaptability and problem-solving in a fast-paced, high-pressure environment, ensuring the timely delivery of scalable, reliable, and high-quality solutions. (All projects and products mentioned are the property of the respective employer. My contributions reflect the work I performed as an employee during my tenure).",
-      tech: ["Laravel", "APIs", "AI onboarding"] },
+      tech: ["Laravel", "APIs","OpenAi", "Google OCR"] },
     { name: "DUBPC", company: "Stalione Lanka", url: "https://dubpcars.com/", image: "",
-      text: "Mobile app for backpackers travelling in Australia and New Zealand.",
+      text: "During my time at Stalione Group, I contributed to the development of DUBPC, a mobile application designed for backpackers traveling across Australia and New Zealand. The app aims to provide a seamless experience for users exploring the region. My involvement focused on building and enhancing the front-end using React Native and developing the backend API using Laravel, collaborating closely with the team to ensure smooth integration and functionality. (All projects and products mentioned are the property of the respective employer. My contributions reflect the work I performed as an employee during my tenure).",
       tech: ["React Native", "Laravel API"] },
     { name: "Hippos POS", company: "Stalione Lanka", url: "https://stalionehippos.com.au/", image: "",
-      text: "Cloud-based point-of-sale system for Australian businesses.",
+      text: "During my time at Stalione Group, I contributed to the development and improvement of HiPPOS, a proprietary cloud-based Point of Sale (POS) system designed for businesses across Australia. HiPPOS focuses on delivering a user-friendly, cost-effective, and efficient way to manage sales, operations, and customer interactions. The system replicates traditional POS workflows while simplifying processes to reduce time consumption and enhance customer satisfaction. My involvement was part of a collaborative development team working to refine features and optimize system performance. (All projects and products mentioned are the property of the respective employer. My contributions reflect the work I performed as an employee during my tenure).",
       tech: ["Laravel", "MySQL"] },
     { name: "Pasofin", company: "Stalione Lanka", url: "https://pasofin.com.au/", image: "",
-      text: "Cloud-based finance management system.",
+      text: "During my time at Stalione Group, I contributed to the development and enhancement of Pasofin, the company’s proprietary cloud-based finance management system. Pasofin is designed to streamline business financial operations, offering features such as invoice creation and tracking, bill and expense management, inventory monitoring, employee hour tracking, payroll processing, and more (All projects and products mentioned are the property of the respective employer. My contributions reflect the work I performed as an employee during my tenure).",
       tech: ["Laravel", "MySQL"] },
     { name: "Rata Mithuro admin & API", company: "Freelance", url: "https://ratamithuro.com/", image: "",
-      text: "Admin dashboard and API for Rata Mithuro Support Services.",
+      text: "Developed a custom web application for Rata Mithuro Support Services, a Sri Lankan home care and in-home support provider. Designed and implemented frontend interfaces, backend functionality, and database management tailored to meet the client’s specific requirements. Delivered a scalable, user-friendly solution that streamlined service management and improved operational efficiency..",
       tech: ["Laravel", "PHP", "MySQL"] },
     { name: "Global design campaigns", company: "KIMP", url: "", image: "",
-      text: "Project management of design campaigns for international clients.",
-      tech: ["Jira", "ClickUp"] },
+      text: "Managed multiple end-to-end creative projects for international clients, acting as the bridge between clients and design teams. Simplified briefs into actionable tasks, coordinated workflows, resolved issues, and ensured on-time delivery of high-quality design assets. Oversaw brand campaigns, identity revamps, and marketing initiatives, focusing on timeline management, communication, and client satisfaction. (All projects and products mentioned are the property of the respective employer. My contributions reflect the work I performed as an employee during my tenure).",
+      tech: ["Own dedicated system"] },
     { name: "ERP label generation", company: "Blue Lotus 360", url: "", image: "",
-      text: "Label generation module for a .NET ERP system.",
+      text: "Worked on enhancing a comprehensive .NET-based ERP system designed to streamline core business operations. Contributed to developing new features, resolving critical system bugs, and improving overall performance and user experience. Implemented label generation functionality using Telerik Reporting, enabling dynamic and accurate document creation. Collaborated closely with the development team throughout the SDLC to ensure timely delivery of robust and scalable solutions. (All projects and products mentioned are the property of the respective employer. My contributions reflect the work I performed as an employee during my tenure).",
       tech: [".NET", "Telerik Reporting"] }
   ],
 
@@ -145,10 +145,12 @@ window.PORTFOLIO = {
 
   /* ---------------- EDUCATION (newest first) ---------------- */
   education: [
-    { years: "2020 – 2023", title: "BSc (Hons) Computing", place: "NIBM, affiliated with Coventry University (UK)", grade: "First Class Honours" },
-    { years: "2019 – 2020", title: "Higher National Diploma in Software Engineering", place: "NIBM", grade: "GPA 3.70 / 4.0" },
-    { years: "2018 – 2019", title: "Diploma in Computer System Design", place: "NIBM", grade: "GPA 3.48 / 4.0" },
-    { years: "2018", title: "Diplomas in Java and PHP Programming, Certificate in Software Engineering", place: "NIBM · Nottingham College of London", grade: "" },
+    { years: "2020 – 2023", title: "BSc (Hons) Computing", place: "NIBM(National Institute of Business Management), affiliated with Coventry University (UK)", grade: "First Class Honours" },
+    { years: "2019 – 2020", title: "Higher National Diploma in Software Engineering", place: "NIBM(National Institute of Business Management)", grade: "GPA 3.70 / 4.0" },
+    { years: "2018 – 2019", title: "Diploma in Computer System Design", place: "NIBM(National Institute of Business Management)", grade: "GPA 3.48 / 4.0" },
+    { years: "2018", title: "Certificate in Java Programming", place: " Nottingham College of London", grade: "" },
+    { years: "2018", title: "Certificate in PHP Programming", place: "Nottingham College of London", grade: "" },
+    { years: "2018", title: "Certificate in Software Engineering", place: "NIBM", grade: "" },
     { years: "2014", title: "Diploma in Software Engineering and Networking", place: "Turnkey IT", grade: "" },
     { years: "2003 – 2017", title: "Primary to Advanced Level", place: "Hindu College, Colombo 4", grade: "" }
   ]
