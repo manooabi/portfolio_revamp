@@ -4,7 +4,7 @@
   const root = document.documentElement;
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   root.classList.add("js");
 
   const icon = {
@@ -82,7 +82,7 @@
   // typing role text
   const roles = P.roles && P.roles.length ? P.roles : [P.title];
   const typed = $("typed");
-  if (calm || roles.length === 1) typed.textContent = roles[0];
+  if (roles.length === 1) typed.textContent = roles[0];
   else {
     let ri = 0, ci = 0, del = false;
     const tick = () => {
@@ -104,7 +104,7 @@
     if (typeof v === "string" && v.startsWith("since:")) n = yearsSince(v.slice(6));
     if (v === "count:projects") n = P.projects.length;
     const isNum = typeof n === "number";
-    return `<div class="stat"><b ${isNum ? `data-to="${n}" data-suf="${esc(suffix)}"` : ""}>${isNum ? (calm ? n + esc(suffix) : "0" + esc(suffix)) : esc(n) + esc(suffix)}</b><span>${esc(label)}</span></div>`;
+    return `<div class="stat"><b ${isNum ? `data-to="${n}" data-suf="${esc(suffix)}"` : ""}>${isNum ? "0" + esc(suffix) : esc(n) + esc(suffix)}</b><span>${esc(label)}</span></div>`;
   }).join("");
 
   // mouse spotlight in the hero
@@ -215,7 +215,7 @@
     requestAnimationFrame(step);
   };
   const show = el => { el.classList.add("in"); };
-  if ("IntersectionObserver" in window && !calm) {
+  if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver(entries => entries.forEach(en => {
       if (!en.isIntersecting) return;
       if (en.target.dataset.to) countUp(en.target); else show(en.target);
