@@ -72,11 +72,12 @@
     img.src = P.photo;
   }
 
-  const cur = P.experience.find(j => j.roles.some(r => /present/i.test(r.to)));
-  if (cur) {
-    const r = cur.roles.find(r => /present/i.test(r.to));
-    $("nowCard").innerHTML = `<small>Currently</small><strong>${esc(r.title)}</strong><span>Since ${esc(r.from)}</span>`;
-  } else $("nowCard").remove();
+  // const cur = P.experience.find(j => j.roles.some(r => /present/i.test(r.to)));
+  // if (cur) {
+  //   const r = cur.roles.find(r => /present/i.test(r.to));
+  //   $("nowCard").innerHTML = `<small>Currently</small><strong>${esc(r.title)}</strong><span>Since ${esc(r.from)}</span>`;
+  // } else $("nowCard").remove();
+  $("nowCard").remove();
   $("stackCard").innerHTML = (P.heroStack || []).map(s => `<b>${esc(s)}</b>`).join("");
 
   // typing role text

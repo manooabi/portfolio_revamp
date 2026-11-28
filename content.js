@@ -42,7 +42,7 @@ window.PORTFOLIO = {
   roles: ["Software Engineer", "Project Manager", "Laravel & PHP Developer", "React & React Native Developer"],
 
   // Small tags floating next to your photo
-  heroStack: ["Laravel", "React", "MySQL"],
+  heroStack: ["Laravel", "React", "MySQL","Ai intergration"],
 
   // Numbers that count up under the top section: [number, suffix, label]
   //   "since:2020"      = years since 2020 (updates itself every year)
@@ -150,7 +150,7 @@ window.PORTFOLIO = {
     { years: "2018 – 2019", title: "Diploma in Computer System Design", place: "NIBM(National Institute of Business Management)", grade: "GPA 3.48 / 4.0" },
     { years: "2018", title: "Certificate in Java Programming", place: " Nottingham College of London", grade: "" },
     { years: "2018", title: "Certificate in PHP Programming", place: "Nottingham College of London", grade: "" },
-    { years: "2018", title: "Certificate in Software Engineering", place: "NIBM", grade: "" },
+    { years: "2018", title: "Certificate in Software Engineering", place: "NIBM(National Institute of Business Management)", grade: "" },
     { years: "2014", title: "Diploma in Software Engineering and Networking", place: "Turnkey IT", grade: "" },
     { years: "2003 – 2017", title: "Primary to Advanced Level", place: "Hindu College, Colombo 4", grade: "" }
   ]
