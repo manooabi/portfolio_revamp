@@ -135,20 +135,38 @@
     "linear-gradient(135deg,#334155,#6366f1)"
   ];
   const abbr = n => n.replace(/[^A-Za-z0-9 ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("");
+  // $("projList").innerHTML = P.projects.map((p, i) => `
+  //   <article class="card glass-card reveal" data-org="${esc(p.company)}" style="--d:${(i % 3) * 0.07}s">
+  //     ${p.image ? `<div class="shot"><img src="${esc(p.image)}" alt="${esc(p.name)} screenshot" loading="lazy"></div>`
+  //               : `<div class="cover" style="--c:${covers[i % covers.length]}"><span>${esc(abbr(p.name))}</span></div>`}
+  //     <div class="card-body">
+  //       <div class="card-top"><span class="org">${esc(p.company)}</span>
+  //         ${p.url ? `<a class="ext" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(p.name)}">${icon.out}</a>` : ""}</div>
+  //       <h3>${esc(p.name)}</h3>
+  //       ${p.url ? `<a class="site" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(host(p.url))}</a>` : ""}
+  //       <p>${esc(p.text)}</p>
+  //       ${p.tech && p.tech.length ? `<div class="stack">${p.tech.map(t => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
+  //     </div>
+  //   </article>`).join("");
   $("projList").innerHTML = P.projects.map((p, i) => `
     <article class="card glass-card reveal" data-org="${esc(p.company)}" style="--d:${(i % 3) * 0.07}s">
       ${p.image ? `<div class="shot"><img src="${esc(p.image)}" alt="${esc(p.name)} screenshot" loading="lazy"></div>`
                 : `<div class="cover" style="--c:${covers[i % covers.length]}"><span>${esc(abbr(p.name))}</span></div>`}
       <div class="card-body">
         <div class="card-top"><span class="org">${esc(p.company)}</span>
-          ${p.url ? `<a class="ext" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(p.name)}">${icon.out}</a>` : ""}</div>
+          <span class="card-links">
+            ${p.repo ? `<a class="ext" href="${esc(p.repo)}" target="_blank" rel="noopener" aria-label="${esc(p.name)} source code on GitHub" title="Source code">${icon.github}</a>` : ""}
+            ${p.url ? `<a class="ext" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="Open ${esc(p.name)}" title="Live site">${icon.out}</a>` : ""}
+          </span>
+        </div>
         <h3>${esc(p.name)}</h3>
-        ${p.url ? `<a class="site" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(host(p.url))}</a>` : ""}
+        ${p.url ? `<a class="site" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(host(p.url))}</a>`
+                : p.repo ? `<a class="site" href="${esc(p.repo)}" target="_blank" rel="noopener">${esc(p.repo.replace(/^https?:\/\/(www\.)?/, ""))}</a>` : ""}
         <p>${esc(p.text)}</p>
         ${p.tech && p.tech.length ? `<div class="stack">${p.tech.map(t => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
       </div>
     </article>`).join("");
-
+    
   const orgs = ["All", ...new Set(P.projects.map(p => p.company))];
   $("tabs").innerHTML = orgs.map((o, i) => `<button class="tab" role="tab" type="button" aria-selected="${i === 0}" data-org="${esc(o)}">${esc(o)}</button>`).join("");
   $("tabs").addEventListener("click", e => {

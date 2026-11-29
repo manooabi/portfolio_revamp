@@ -125,7 +125,13 @@ window.PORTFOLIO = {
       tech: ["Own dedicated system"] },
     { name: "ERP label generation", company: "Blue Lotus 360", url: "", image: "",
       text: "Worked on enhancing a comprehensive .NET-based ERP system designed to streamline core business operations. Contributed to developing new features, resolving critical system bugs, and improving overall performance and user experience. Implemented label generation functionality using Telerik Reporting, enabling dynamic and accurate document creation. Collaborated closely with the development team throughout the SDLC to ensure timely delivery of robust and scalable solutions. (All projects and products mentioned are the property of the respective employer. My contributions reflect the work I performed as an employee during my tenure).",
-      tech: [".NET", "Telerik Reporting"] }
+      tech: [".NET", "Telerik Reporting"] },
+  { name: "Portfolio CMS", company: "Freelance",
+  url: "https://fantastic-claudetta-manooabhillash-c8150b90.koyeb.app/",
+  repo: "https://github.com/manooabi/my-portfolio",
+  image: "",
+  text: "Full-stack Laravel portfolio with a login-protected admin panel. Built CRUD modules to manage personal info, work experience, employers, projects, education and skills, with validated image uploads. Integrated the Google Drive API (OAuth 2.0 refresh-token flow) to store and serve the profile photo, skill icons and CV. The public site is rendered with Blade and includes a dark/light theme, project tabs by employer and scroll animations. Containerised with Docker and deployed on Koyeb.",
+  tech: ["Laravel", "PHP", "Blade", "MySQL", "Google Drive API", "OAuth 2.0", "Docker", "Koyeb"] },
   ],
 
   /* ---------------- SKILLS ----------------
